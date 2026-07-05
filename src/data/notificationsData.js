@@ -1,0 +1,16 @@
+const notificationsData = [
+  {
+    id: 1,
+    message: "React Assignment Submission Tomorrow"
+  },
+  {
+    id: 2,
+    message: "Attendance Updated Successfully"
+  },
+  {
+    id: 3,
+    message: "New Course Added"
+  }
+];
+
+export default notificationsData;
